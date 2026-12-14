@@ -10,12 +10,6 @@
 
 With the growing consumption of packaged foods, most people struggle to decode complex nutritional labels. Foodlytics addresses this by combining OCR-based label scanning, AI-powered health analysis, personalized recommendations, and gamified engagement — all in one cross-platform mobile app.
 
-### Authors
-| Name | Roll No. |
-|------|----------|
-| Ayush Dixit | 2100520100021 |
-| Kalpana Bharti | 2100520100034 |
-| Lalit Kumar Singh | 2100520100044 |
 
 **Supervisors:** Prof. M.H. Khan & Mr. Raghvendra Singh  
 **Department:** Computer Science & Engineering, IET Lucknow
